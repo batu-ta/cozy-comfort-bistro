@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Comfort Bistro - Comfort Food for the Soul</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Welcome to Cozy Comfort Bistro, the ultimate interactive landing page for soul-soothing comfort foods. Customize your plate, match your mood, and listen to warm soundscapes.">
+  <meta name="keywords" content="comfort food, bistro, interactive recipe, cozy kitchen, css art, web audio api">
+  <meta property="og:title" content="Cozy Comfort Bistro - Comfort Food for the Soul">
+  <meta property="og:description" content="Customize your plate, match your mood, and listen to warm soundscapes in our virtual cozy kitchen.">
+  <meta property="og:image" content="assets/ramen.jpg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-midnight-cocoa">
+
+  <div id="app-wrapper">
+    
+    <!-- HEADER -->
+    <header class="main-header">
+      <div class="logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Cozy Comfort Bistro</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero-section">Cozy Art</a>
+        <a href="#quiz-section">Soul Matcher</a>
+        <a href="#builder-section">Plate Builder</a>
+        <a href="#recipe-section">Cozy Recipes</a>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      
+      <!-- HERO & CSS ART SECTION -->
+      <section id="hero-section" class="hero-layout">
+        <div class="hero-text-block">
+          <span class="subtitle">A Virtual Culinary Sanctuary</span>
+          <h1>Comfort Food <br><span class="italic-serif">for the Soul</span></h1>
+          <p class="hero-desc">
+            Escape the busy world and step into our digital kitchen. Sit by the window, listen to the rain, customize your virtual comfort plate, and discover cozy recipes.
+          </p>
+          <div class="hero-actions">
+            <a href="#quiz-section" class="btn btn-primary">Find Your Match</a>
+            <a href="#builder-section" class="btn btn-secondary">Build a Plate</a>
+          </div>
+        </div>
+        
+        <!-- CSS Art Steaming Cocoa Cup -->
+        <div class="hero-art-block">
+          <div class="art-container">
+            <div class="saucer"></div>
+            <div class="cup" id="cocoa-cup">
+              <div class="handle"></div>
+              <div class="cocoa-liquid">
+                <div class="marshmallow m1"></div>
+                <div class="marshmallow m2"></div>
+                <div class="marshmallow m3"></div>
+              </div>
+              <!-- Steam elements -->
+              <div class="steam-container">
+                <div class="steam s1"></div>
+                <div class="steam s2"></div>
+                <div class="steam s3"></div>
+              </div>
+            </div>
+            <span class="art-hint">Hover to heat • Click to add marshmallow!</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- AMBIENCE CONTROLS -->
+      <section id="ambience-section" class="ambience-bar">
+        <div class="control-group">
+          <h3>Ambient Soundscape</h3>
+          <div class="button-toggle-group">
+            <button class="sound-btn active" data-sound="none">🔇 Silent</button>
+            <button class="sound-btn" data-sound="rain">🌧️ Rainy Cafe</button>
+            <button class="sound-btn" data-sound="fire">🔥 Crackling Fire</button>
+          </div>
+        </div>
+        
+        <div class="control-group">
+          <h3>Cozy Theme</h3>
+          <div class="button-toggle-group">
+            <button class="theme-btn active" data-theme="midnight-cocoa">🟫 Midnight Cocoa</button>
+            <button class="theme-btn" data-theme="teal-cabin">🟩 Teal Cabin</button>
+            <button class="theme-btn" data-theme="golden-sunset">🟧 Golden Sunset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOUL FOOD MATCHER (QUIZ) -->
+      <section id="quiz-section" class="quiz-layout">
+        <div class="quiz-container">
+          <div class="quiz-card" id="quiz-card">
+            <h2>The Soul Food Matcher</h2>
+            <p class="quiz-intro">Feeling out of sorts or just looking for a cozy pick-me-up? Answer three simple questions to reveal the dish that will heal your day.</p>
+            
+            <div class="quiz-flow" id="quiz-flow">
+              <!-- Step 1: Mood -->
+              <div class="quiz-step active" data-step="1">
+                <h3>1. How is your soul feeling right now?</h3>
+                <div class="options-grid">
+                  <button class="option-btn" data-val="stressed">🤯 Stressed & Tired</button>
+                  <button class="option-btn" data-val="chilled">🥶 Cold & Shivering</button>
+                  <button class="option-btn" data-val="nostalgic">🏠 Nostalgic</button>
+                  <button class="option-btn" data-val="happy">☀️ Happy & Hungry</button>
+                </div>
+              </div>
+
+              <!-- Step 2: Weather -->
+              <div class="quiz-step" data-step="2">
+                <h3>2. Look out the window. What's the vibe?</h3>
+                <div class="options-grid">
+                  <button class="option-btn" data-val="rainy">🌧️ Rainy / Grey</button>
+                  <button class="option-btn" data-val="snowy">❄️ Snowy / Frosty</button>
+                  <button class="option-btn" data-val="sunny">😎 Sunny / Bright</button>
+                  <button class="option-btn" data-val="night">🌙 Cozy Evening</button>
+                </div>
+              </div>
+
+              <!-- Step 3: Taste -->
+              <div class="quiz-step" data-step="3">
+                <h3>3. What flavor profile does your body crave?</h3>
+                <div class="options-grid">
+                  <button class="option-btn" data-val="creamy">🧀 Savory & Creamy</button>
+                  <button class="option-btn" data-val="hot">🍜 Hot & Brothy</button>
+                  <button class="option-btn" data-val="sweet">🍫 Warm & Sweet</button>
+                  <button class="option-btn" data-val="hearty">🥘 Hearty & Spiced</button>
+                </div>
+              </div>
+
+              <!-- Results screen -->
+              <div class="quiz-step" data-step="result" id="quiz-result">
+                <!-- Dynamically populated by JS -->
+              </div>
+            </div>
+            
+            <!-- Progress indicator -->
+            <div class="quiz-progress-bar">
+              <div class="progress-fill" id="progress-fill" style="width: 25%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE PLATE BUILDER -->
+      <section id="builder-section" class="builder-layout">
+        <div class="builder-header">
+          <h2>Virtual Plate Builder</h2>
+          <p>Assemble your dream comfort meal. Choose your foundation, add your primary comfort food, and top it off with warm garnishes.</p>
+        </div>
+        
+        <div class="builder-workspace">
+          <!-- Plate Canvas -->
+          <div class="plate-canvas">
+            <div class="plate">
+              <!-- Base layers -->
+              <div class="plate-base-layer" id="plate-base"></div>
+              <!-- Main food layer -->
+              <div class="plate-main-layer" id="plate-main"></div>
+              <!-- Garnish layer -->
+              <div class="plate-garnish-layer" id="plate-garnish"></div>
+            </div>
+          </div>
+
+          <!-- Controls Panel -->
+          <div class="builder-controls">
+            <div class="builder-panel">
+              <h3>1. Choose the Foundation</h3>
+              <div class="builder-buttons" data-layer="base">
+                <button class="builder-btn active" data-val="empty">None</button>
+                <button class="builder-btn" data-val="mash">🥔 Fluffy Mash</button>
+                <button class="builder-btn" data-val="pasta">🍝 Fresh Pasta</button>
+                <button class="builder-btn" data-val="rice">🍚 Buttered Rice</button>
+              </div>
+            </div>
+
+            <div class="builder-panel">
+              <h3>2. Choose the Main Dish</h3>
+              <div class="builder-buttons" data-layer="main">
+                <button class="builder-btn active" data-val="empty">None</button>
+                <button class="builder-btn" data-val="stew">🍲 Hearty Beef Stew</button>
+                <button class="builder-btn" data-val="mac">🧀 Gooey Mac & Cheese</button>
+                <button class="builder-btn" data-val="chili">🌶️ Warming Bean Chili</button>
+              </div>
+            </div>
+
+            <div class="builder-panel">
+              <h3>3. Sprinkle Toppings</h3>
+              <div class="builder-buttons" data-layer="garnish">
+                <button class="builder-btn active" data-val="empty">None</button>
+                <button class="builder-btn" data-val="cheese">🧀 Melting Cheddar</button>
+                <button class="builder-btn" data-val="butter">🧈 Pat of Butter</button>
+                <button class="builder-btn" data-val="parsley">🌱 Fresh Parsley</button>
+              </div>
+            </div>
+
+            <div class="builder-summary" id="builder-summary">
+              Plate Description: Empty plate. Add some layers!
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECIPES CARD DECK -->
+      <section id="recipe-section" class="recipe-layout">
+        <div class="recipe-header">
+          <h2>Cozy Comfort Classics</h2>
+          <p>Hover over the cards to reveal the cooking steps and cozy secrets of our top three comfort dishes.</p>
+        </div>
+
+        <div class="recipe-grid">
+          <!-- Card 1: Ramen -->
+          <div class="recipe-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="assets/ramen.jpg" alt="Cozy Tonkotsu Ramen">
+                <div class="card-front-info">
+                  <h3>Steaming Tonkotsu Ramen</h3>
+                  <span class="prep-tag">🔥 4 Hours • Warm & Brothy</span>
+                </div>
+              </div>
+              <div class="card-back">
+                <h3>Tonkotsu Ramen</h3>
+                <p class="secret-tag">🤫 <strong>Cozy Secret:</strong> A dash of black garlic oil (Mayu) at the end adds deep, satisfying warmth.</p>
+                <ol>
+                  <li>Simmer pork bones for 4 hours with ginger and onions to make the milky broth.</li>
+                  <li>Boil ramen noodles al dente.</li>
+                  <li>Assemble in a warm bowl with chashu pork, half-boiled egg, and nori.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Mac & Cheese -->
+          <div class="recipe-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="assets/mac-and-cheese.jpg" alt="Baked Mac & Cheese">
+                <div class="card-front-info">
+                  <h3>Crispy Skillet Mac & Cheese</h3>
+                  <span class="prep-tag">🧀 45 Min • Rich & Creamy</span>
+                </div>
+              </div>
+              <div class="card-back">
+                <h3>Baked Mac & Cheese</h3>
+                <p class="secret-tag">🤫 <strong>Cozy Secret:</strong> Add a pinch of nutmeg and mustard powder to the cheese sauce to elevate the depth of flavor.</p>
+                <ol>
+                  <li>Cook elbow macaroni 1 minute under packaging instructions.</li>
+                  <li>Make a roux, whisk in milk, and melt Sharp Cheddar and Gruyere.</li>
+                  <li>Fold pasta, top with panko breadcrumbs, and bake until bubbling.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Cookies -->
+          <div class="recipe-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="assets/cookies.jpg" alt="Warm Chocolate Chip Cookies">
+                <div class="card-front-info">
+                  <h3>Gooey Chocolate Chip Cookies</h3>
+                  <span class="prep-tag">🍪 20 Min • Warm & Sweet</span>
+                </div>
+              </div>
+              <div class="card-back">
+                <h3>Cozy Chocolate Chip Cookies</h3>
+                <p class="secret-tag">🤫 <strong>Cozy Secret:</strong> Brown the butter beforehand for a nutty, caramel profile, and sprinkle sea salt flakes on top.</p>
+                <ol>
+                  <li>Cream browned butter with brown and white sugar.</li>
+                  <li>Fold in dark chocolate chunks and chill the dough for 1 hour.</li>
+                  <li>Bake at 180°C for 9-11 minutes until edges are golden but center is soft.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+      <p>Built with ☕ & 💻 for the **DEV.to Frontend Challenge: Comfort Food Edition**</p>
+      <p>&copy; 2026 Cozy Comfort Bistro. All Rights Reserved.</p>
+    </footer>
+
+  </div>
+
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
